@@ -1,0 +1,6 @@
+{
+  "name": "আদ দাওয়াত উল্লাহ ফাউন্ডেশন",
+  "description": "মানবতার সেবায় আল্লাহর সন্তুষ্টির আশায় — আদ দাওয়াত উল্লাহ ফাউন্ডেশনের সদস্য, মাসিক চাঁদা ও বকেয়া, প্রকল্প এবং আয়-ব্যয়ের হিসাব ব্যবস্থাপনা।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
